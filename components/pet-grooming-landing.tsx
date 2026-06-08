@@ -15,7 +15,7 @@ import {
   ChevronRight,
   Clock,
   Heart,
-  Instagram,
+
   Mail,
   MapPin,
   PawPrint,
@@ -511,7 +511,7 @@ export default function PetGroomingLanding() {
             ))}
           </div>
           <div className="flex gap-2">
-            {[Instagram, Mail, Phone].map((Icon, index) => (
+            {[ Mail, Phone].map((Icon, index) => (
               <a
                 key={index}
                 href={index === 0 ? "https://instagram.com" : "#booking"}
